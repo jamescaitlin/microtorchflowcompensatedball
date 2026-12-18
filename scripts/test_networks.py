@@ -32,6 +32,7 @@ DATA_ROOT = REPO_ROOT / "simulation_data" / "data"
 #     "Ballt2Ballt2": "simulation_data/grad/grad_ivim_T2.txt",
 #     "Ballt2": "simulation_data/grad/grad_ivim_T2_small.txt",
 #     "Tensor": "simulation_data/grad/grad_HCP_with_deltas.txt",
+#     "Flowcompensatedball": "simulation_data/grad/grad_fcb.txt",
 # }
 
 
