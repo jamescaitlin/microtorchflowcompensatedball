@@ -17,4 +17,4 @@ model_grad:
   AnisotropicIvim: src/microtorch/resources/protocols/grad_anisotropic_ivim.txt
   Sandi: src/microtorch/resources/protocols/grad_sandi.txt
   Verdict: src/microtorch/resources/protocols/grad_verdict.txt
-  Flowcompensatedball: src/microtorch/resources/protocols/grad_HCP_with_deltas.txt
+  Flowcompensatedball: src/microtorch/resources/protocols/grad_fcb.txt
